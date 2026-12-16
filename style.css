@@ -1,0 +1,20 @@
+body {
+    font-family: system-ui, sans-serif;
+    background: #0f172a;
+    color: #f8fafc;
+    display: grid;
+    place-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.tarjeta {
+    background: #1e293b;
+    padding: 2rem 3rem;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.rol {
+    color: #38bdf8;
+}
